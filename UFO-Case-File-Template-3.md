@@ -1,14 +1,14 @@
 # UFO Case File
 
 ## Contents
-1. Introduction
-2. Chronology
-3. Government Influence & Cover-up
-4. Eyewitness Accounts
-5. Scientific Evidence
-6. Believers’ Arguments
-7. Skeptics’ Arguments
-8. Conclusion
+1. [Introduction](#introduction)
+2. [Chronology](#chronology)
+3. [Government Influence & Cover-up](#government-influence--cover-up)
+4. [Eyewitness Accounts](#eyewitness-accounts)
+5. [Scientific Evidence](#scientific-evidence)
+6. [Believers’ Arguments](#believers-arguments)
+7. [Skeptics’ Arguments](#skeptics-arguments)
+8. [Conclusion](#conclusion)
 
 ## Introduction
 This UFO case file is an overview of a particular incident, detailing all the relevant facts, theories, and debates surrounding the issue. It will explore both sides of the argument, skeptics and believers, but will lean slightly towards the belief that UFOs and aliens are real. This document will provide a comprehensive overview of the incident in question. 
