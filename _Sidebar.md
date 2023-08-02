@@ -1,5 +1,6 @@
 # [About Disclosure Wiki](#about-disclosure-wiki)
-  ## [Example Subcategory](#example-subcategory)
+  ## - [Example Subcategory](#example-subcategory)
+  ## - [Example Subcategory](#example-subcategory)
 # [Cases](#cases)
   ## - [Example Subcategory](#example-subcategory)
 # [Disclosure Timeline](#disclosure-timeline)
