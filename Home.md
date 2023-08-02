@@ -1,12 +1,12 @@
 # About the Disclosure Wiki Project
 
-## Introduction
-
-> Insert a short and engaging introduction about the project here. This is a great place to describe what the wiki is about, its purpose, and what visitors can expect to find.
-
 ## Project News & Updates
 
 > Share the latest news, announcements, and updates related to the project here. Keep the community informed about recent developments and exciting events.
+
+## Introduction
+
+> Insert a short and engaging introduction about the project here. This is a great place to describe what the wiki is about, its purpose, and what visitors can expect to find.
 
 ## Trailheads
 
