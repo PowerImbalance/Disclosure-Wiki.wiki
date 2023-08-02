@@ -41,5 +41,5 @@
 > Provide a list of recent updates, changes, or additions to the wiki here. Keep the community informed about the latest improvements and contributions.
 
 ---
-> Insert any additional information, acknowledgments, or footer content here.
+> Last Updated: (date magic)
 
