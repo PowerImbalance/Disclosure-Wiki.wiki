@@ -4,7 +4,7 @@
 # [How to Contribute](#how-to-contribute)🤝
   - [Example Subcategory](#example-subcategory)
   - [Example Subcategory](#example-subcategory)
-# [Cases](#cases)🛸👽
+# [Cases](#cases)🛸
   - [Example Subcategory](#example-subcategory)
   - [Example Subcategory](#example-subcategory)
 # [Disclosure Timeline](#disclosure-timeline)⏳
