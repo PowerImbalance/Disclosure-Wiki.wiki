@@ -1,24 +1,24 @@
-# [About Disclosure Wiki](#about-disclosure-wiki)📚💡
+# [About Disclosure Wiki](#about-disclosure-wiki)📋
   - [Example Subcategory](#example-subcategory)
   - [Example Subcategory](#example-subcategory)
-# [How to Contribute](#how-to-contribute)
+# [How to Contribute](#how-to-contribute)🤝
   - [Example Subcategory](#example-subcategory)
   - [Example Subcategory](#example-subcategory)
-# [Cases](#cases)
+# [Cases](#cases)🛸
   - [Example Subcategory](#example-subcategory)
   - [Example Subcategory](#example-subcategory)
-# [Disclosure Timeline](#disclosure-timeline)
+# [Disclosure Timeline](#disclosure-timeline)⏳
   - [Example Subcategory](#example-subcategory)
   - [Example Subcategory](#example-subcategory)
-# [Governments & Organizations](#governments--organizations)
+# [Governments & Organizations](#governments--organizations)🏛️🏢
   - [Example Subcategory](#example-subcategory)
   - [Example Subcategory](#example-subcategory)
-# [History](#history)
+# [History](#history)📚
   - [Example Subcategory](#example-subcategory)
   - [Example Subcategory](#example-subcategory)
-# [People](#people)
+# [People](#people)👤
   - [Example Subcategory](#example-subcategory)
   - [Example Subcategory](#example-subcategory)
-# [Places](#places)
+# [Places](#places)🗺️
   - [Example Subcategory](#example-subcategory)
   - [Example Subcategory](#example-subcategory)
