@@ -1,4 +1,4 @@
-[[About Disclosure Wiki](#about-disclosure-wiki)]
+- [About Disclosure Wiki](#about-disclosure-wiki)
   - [Example Subcategory](#example-subcategory)
 - [Cases](#cases)
   - [Example Subcategory](#example-subcategory)
