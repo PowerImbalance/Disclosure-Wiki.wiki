@@ -1,4 +1,4 @@
-# [About Disclosure Wiki](#about-disclosure-wiki)📋
+# [About Disclosure Wiki](#about-disclosure-wiki)👋
   - [Example Subcategory](#example-subcategory)
   - [Example Subcategory](#example-subcategory)
 # [How to Contribute](#how-to-contribute)🤝
