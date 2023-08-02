@@ -22,20 +22,6 @@
 
 > Brief description or summary of the third trailhead section.
 
-## New!
-
-### New Section 1
-
-> Short overview or summary of the new content in the first section.
-
-### New Section 2
-
-> Short overview or summary of the new content in the second section.
-
-### New Section 3
-
-> Short overview or summary of the new content in the third section.
-
 ## Recent Updates
 
 > Provide a list of recent updates, changes, or additions to the wiki here. Keep the community informed about the latest improvements and contributions.
