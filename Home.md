@@ -4,7 +4,11 @@
 
 > Insert a short and engaging introduction about the project here. This is a great place to describe what the wiki is about, its purpose, and what visitors can expect to find.
 
-## News & Updates
+## Project News & Updates
+
+> Share the latest news, announcements, and updates related to the project here. Keep the community informed about recent developments and exciting events.
+
+## How to Help
 
 > Share the latest news, announcements, and updates related to the project here. Keep the community informed about recent developments and exciting events.
 
@@ -21,10 +25,6 @@
 ### Topic 3
 
 > Brief description or summary of the third trailhead section.
-
-## Recent Updates
-
-> Provide a list of recent updates, changes, or additions to the wiki here. Keep the community informed about the latest improvements and contributions.
 
 ---
 > Last Updated: (date magic)
