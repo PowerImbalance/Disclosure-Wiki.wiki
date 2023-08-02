@@ -8,10 +8,6 @@
 
 > Share the latest news, announcements, and updates related to the project here. Keep the community informed about recent developments and exciting events.
 
-## How to Help
-
-> Share the latest news, announcements, and updates related to the project here. Keep the community informed about recent developments and exciting events.
-
 ## Trailheads
 
 ### Topic 1
