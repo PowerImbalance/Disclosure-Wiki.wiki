@@ -1,4 +1,4 @@
-# Welcome to Disclosure Wiki!
+# About the Disclosure Wiki Project
 
 ## Introduction
 
